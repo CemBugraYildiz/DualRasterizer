@@ -1,0 +1,42 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.VC.opendb
+*.ipch
+ipch/
+*.sdf
+*.opensdf
+
+# CMake / Visual Studio "Open Folder" build output
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CMakeUserPresets.json
+
+# Build artifacts (only in non-library paths)
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.o
+*.pch
+*.ilk
+*.pdb
+*.idb
+*.tlog
+*.log
+*.exp
+*.exe
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep libraries and resources (SDL2, dx11effects, vld, models)
+!project/libs/**
+!project/resources/**
